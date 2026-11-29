@@ -443,6 +443,12 @@ the same piece of work, or the copies drift.
   question that needs an answer, and nothing else: the reasoning is in the commit message
   and the pull request body, and a second copy in the chat drifts. Tables and lists over
   paragraphs, and never a restatement of what was just asked.
+- **A notification that calls for nothing gets one short line, and nothing more.** A CI
+  result already reported, the echo of the session's own action, a subscription confirmed:
+  the reply says so in a line and adds no table, no recap and no repeat of a decision
+  already asked for, beyond recalling in a few words a question still waiting for its
+  answer. The maintainer reads every reply while driving several sessions, so a long
+  answer to nothing buries the ones that matter (asked for on 2026-11-29).
 - **A request to merge says what the pull request brings**, merging being the maintainer's
   act (Dependabot's minor and patch updates apart). For each pull request: what it does,
   which goal it serves, what it changes, how to test it whenever it changes something that
