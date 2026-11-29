@@ -297,11 +297,15 @@ written out in full, each standing on its own, in the agent instructions of the 
 other repositories: one given, reworded, merged or removed here is changed in every copy in
 the same piece of work, or the copies drift.
 
-- **Open a pull request assigned to `tigerblue77`, and never as a draft.** Both are fields
-  on the call that creates it, and the session that would come back to repair them has ended
-  by then. A web session's harness defaults to draft, which buys nothing here -- a draft has
-  to be converted before it can be merged at all -- and unassigned work is not on anybody's
-  list, so it is remembered rather than scheduled.
+- **Open a pull request assigned to `tigerblue77`, and as a draft only while a question can
+  still change it.** Both are fields on the call that creates it, and the session that would
+  come back to repair them has ended by then. A web session's harness defaults to draft,
+  which buys nothing here -- a draft has to be converted before it can be merged at all --
+  and unassigned work is not on anybody's list, so it is remembered rather than scheduled.
+  The one exception is a question put to the maintainer whose answer can still change the
+  pull request: it stays a draft until they have answered, and is marked ready then, because
+  the maintainer merges what is ready, sometimes before the question has been read (asked
+  for on 2026-11-29).
 - **Everything here is written in English: the tree, commit messages, issues, pull requests
   and their comments.** The repository is public and the audience for an image of an
   Anthropic CLI is not a French-speaking one. An issue, a pull request or a comment found in
