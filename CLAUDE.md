@@ -450,6 +450,12 @@ the same piece of work, or the copies drift.
   verified, and why. Several come in merge order: the one their dependencies impose, else
   the simplest first, so that each review starts from a smaller diff. A bare "this is ready"
   leaves all of that to the maintainer.
+- **A pull request's body opens with what it brings.** Right after its closing keyword, a
+  `## What it brings` section says in plain words what merging it gives: the problem it
+  ends, what it adds, with figures where there are any, and what has to be done to benefit
+  from it. The table of files comes after. A body that starts with what changed, file by
+  file, leaves the maintainer to work out why it matters, which is the question they
+  opened it with (asked for on 2026-11-29).
 - **A secret's value is never written where it can be read again**: not in the chat, an
   issue, a pull request, a comment, a commit message or a command, examples included. It is
   named (its variable, its file, its secret name), never quoted, and a command that touches
