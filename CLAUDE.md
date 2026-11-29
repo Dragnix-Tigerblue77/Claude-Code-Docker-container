@@ -336,11 +336,11 @@ the same piece of work, or the copies drift.
   instructions give, so that the maintainer can go from any issue, pull request or comment
   straight to the conversation that produced it -- the only place the reasoning that never
   reached the text still lives. The tooling appends a footer of its own to some posts, a
-  pull request for one, and only the signature stays: once the post exists, its body is
-  edited so that the signature is the last thing in it, since two lines saying the same
-  thing are noise and only this one carries the maintainer's name. An issue opened without
-  a signature is the case this rule exists for: nothing then links it to its conversation.
-  The wording is the maintainer's, "supervised by" and not "reviewed by", and it is one
+  pull request for one, and only the signature stays visible: the next rule hides that
+  footer, since two lines saying the same thing are noise and only this one carries the
+  maintainer's name. An issue opened
+  without a signature is the case this rule exists for: nothing then links it to its
+  conversation. The wording is the maintainer's, "supervised by" and not "reviewed by", and it is one
   fixed formula, because it is a signature and not prose. A commit message is not covered:
   it credits the agent in a `Co-Authored-By` trailer and carries the maintainer's
   `Signed-off-by`, as the rule on sign-offs above says.

@@ -282,10 +282,11 @@ jobs:
             decided true true "Forced rebuild requested."
           fi
 
-          # Read the moving tag's config once and take both labels off it. The
-          # version tag is not the reference here: it is immutable by design, so
-          # it cannot say whether the CHANNEL is up to date, which is the
-          # question a refresh has to answer
+          # Read the moving tag's config once and take the three labels off it
+          # (version, base digest, recipe digest). The version tag is not the
+          # reference here: it is immutable by design, so it cannot say whether
+          # the CHANNEL is up to date, which is the question a refresh has to
+          # answer
           errors="$RUNNER_TEMP/imagetools-error.txt"
           if config="$(docker buildx imagetools inspect "${IMAGE}:${MOVING_TAG}" --format '{{json .Image}}' 2>"$errors")"; then
             label() {
@@ -410,7 +411,7 @@ jobs:
           }
 
       # A label that failed to be written is indistinguishable from one that was
-      # never asked for, and the workflow issue #1 needs will read two of these
+      # never asked for, and the workflow issue #1 needs will read three of these
       # back to decide whether to rebuild. Checking them here means a typo in a
       # --label flag fails the pull request that introduced it, rather than
       # turning into a refresh job that finds nothing recorded and rebuilds
